@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lily · Bud to Bloom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <header id="hud">
+    <p class="eyebrow">Lilium · bud to bloom</p>
+    <h1>Lily</h1>
+    <p class="state" id="stateName">Bud</p>
+    <p class="note" id="stateNote">A tight green bud, sealed shut</p>
+  </header>
+
+  <footer id="controls">
+    <nav id="states" aria-label="Jump to a growth stage">
+      <button data-i="0"><span>Bud</span><i></i></button>
+      <button data-i="1"><span>Swelling</span><i></i></button>
+      <button data-i="2"><span>Blush</span><i></i></button>
+      <button data-i="3"><span>Opening</span><i></i></button>
+      <button data-i="4"><span>Unfurling</span><i></i></button>
+      <button data-i="5"><span>Bloom</span><i></i></button>
+    </nav>
+    <div class="actions">
+      <button id="play" aria-label="Pause">Pause</button>
+      <button id="regen">New lily</button>
+    </div>
+  </footer>
+
+  <p id="hint">Drag to orbit · Scroll to zoom · 1–6 stage · Space pause · N new lily</p>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
